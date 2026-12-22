@@ -5,15 +5,23 @@ permalink: /terms/
 
 # DishRank Terms of Use
 
-*Version 2026-11-18. These match the terms shown in the app.*
+*Version 2026-12-21. These match the terms shown in the app.*
 
 ## What you can add
 
 Ratings, short tips and dishes you have actually eaten. Keep it about the food.
 
+## Who sees your ratings and tips
+
+Your ratings count toward each dish’s score without your name. Tips are public: anyone can read them on the dish page, with the score you gave and when you gave it, but never with your name. Your want to try list is private to you.
+
+## Groups
+
+If you join a group, its members see the name you chose, every dish you’ve rated, your scores and your tips, including ones from before you joined. They don’t see your email, dishes you added that aren’t public, or your want to try list. You can leave any time: your ratings stay, and the group stops seeing them. Anyone with a group’s code can join it, so share it only with people you trust.
+
 ## Zero tolerance
 
-No hate, harassment, threats, sexual content, spam, fake reviews, or personal information about anyone. Breaking this gets content removed and the account closed.
+No hate, harassment, threats, sexual content, spam, fake reviews, or personal information about anyone. This covers the name you pick in a group too. Breaking this gets content removed and the account closed.
 
 ## Reports
 
@@ -29,7 +37,7 @@ Your own photo of the dish, no people in focus, and nothing personal in the fram
 
 ## Photo license
 
-You keep the copyright in your photos. By posting one, you give DishRank a free, worldwide, non-exclusive license to store, show, resize and crop it in the app and in DishRank’s own promotion. Because approved photos stay on DishRank after you delete your account, this license continues after that, until the photo is removed.
+You keep the copyright in your photos. By posting one, you give DishRank a free, worldwide, non-exclusive license to store, show, resize and crop it in the app and in its own promotion. Because approved photos stay in the app after you delete your account, this license continues after that, until the photo is removed.
 
 ## Removing a photo
 
@@ -37,7 +45,7 @@ To take down a photo you posted, including one from before you deleted your acco
 
 ## Your account
 
-You can delete your account any time from the You tab. Your star ratings stay on the dishes with no name attached. Photos we approved stay too, with no name attached; photos still waiting for review, or not approved, are deleted.
+You can delete your account any time from the You tab. Your tips, your group names and your want to try list are deleted. Your ratings stay on the dishes with no name attached. Photos we approved stay too, with no name attached; photos still waiting for review, or not approved, are deleted.
 
 ## Allergies
 

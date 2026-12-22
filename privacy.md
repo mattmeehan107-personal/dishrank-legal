@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 
 
-*Last updated 2026-11-18.*
+*Last updated 2026-12-21.*
 
 DishRank helps you decide what to order at restaurants. This policy explains what we collect
 and why. We don't sell your data, show ads, or track you across other apps or websites.
@@ -13,9 +13,16 @@ and why. We don't sell your data, show ads, or track you across other apps or we
 
 - **Account info** — your email address and a password (stored hashed by our auth provider),
   only if you create an account. You can browse without one.
-- **Your ratings** — star ratings and optional one-line tips you submit for dishes. Ratings
-  feed dish scores shown to all users; tips are tied to your account. If you delete your
-  account, ratings remain without any link to you (see below).
+- **Your ratings** — ratings and optional one-line tips you submit for dishes, linked to
+  your account. Ratings feed dish scores shown to all users. **Tips are public**: anyone,
+  signed in or not, can read them on the dish page, with the score you gave and when, but
+  never with your name, email or account. If you delete your account, tips are erased and
+  ratings remain without any link to you (see below).
+- **Groups** — only if you join one with a code. We store which group you're in, when you joined
+  and the name you chose for it. See "What a group sees" below. We also keep the times you
+  tried a code, to stop people guessing. Times over a day old are cleared the next time you try.
+- **Want to try** — the dishes you save, linked to your account. Only you can see this list, and
+  it never affects a score. Rating a dish takes it off.
 - **Dishes you add** — the dish name and category, linked to your account. If you delete your
   account the dish stays, with no creator attached.
 - **Dish photos you add** — only when you choose to add one, from your camera or your photo
@@ -40,11 +47,28 @@ and why. We don't sell your data, show ads, or track you across other apps or we
 We do not collect your location, contacts, advertising identifiers, or any photos other than
 the ones you choose to add.
 
+## What a group sees
+
+Everyone in a group you join sees:
+
+- the name you chose for that group
+- every public dish you have rated, with your score, your tip and when you rated it,
+  **including ratings and tips from before you joined**
+
+They don't see your email, your want to try list, dishes you added that aren't public, or ratings
+we have hidden for breaking the terms. People outside the group see none of this.
+
+Anyone who has the group's code can join it, and every member can see the code, so a group is only
+as private as its members keep it. When you leave, or delete your account, the group stops seeing
+your name, ratings and tips. If you hide a person, neither of you sees the other in the group. We
+don't tell them.
+
 ## How it's stored
 
 Data is stored with Supabase (our database and authentication provider) in the United
-States. Access is restricted by row-level security; usage events cannot be read back by app
-users, and neither can feedback. Dish photos sit in a private storage bucket: the app gets a
+States. Access is restricted by row-level security. The app can read your rating records only when
+you are signed in as you; other people get only what is described above. Usage events cannot be read
+back by app users, and neither can feedback. Dish photos sit in a private storage bucket: the app gets a
 short-lived link only for approved photos (and for your own), so an unapproved photo can't be
 opened by anyone else, even with its address.
 
@@ -52,8 +76,8 @@ opened by anyone else, even with its address.
 
 - Browse without an account.
 - Delete your account any time in the app (You → Delete account), or by emailing
-  dishrank.support@gmail.com. This erases your account, email, any tips you wrote, and your blocks and terms record. Reports and feedback you sent stay, unlinked from you, so the review trail stays intact. Your
-  star ratings stay on the dishes **anonymously** — no longer linked to you or any account —
+  dishrank.support@gmail.com. This erases your account, email, any tips you wrote, your group names and memberships, your want to try list, and your blocks and terms record. Reports and feedback you sent stay, unlinked from you, so the review trail stays intact. Your
+  ratings stay on the dishes **anonymously** — no longer linked to you or any account —
   so dish scores don't change suddenly when someone leaves. **Approved dish photos also stay,
   anonymously**: the link to your account is removed and they are never shown with a name.
   Photos still waiting for review, or not approved, are deleted with your account.
