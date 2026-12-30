@@ -5,7 +5,7 @@ permalink: /terms/
 
 # DishRank Terms of Use
 
-*Version 2026-12-21. These match the terms shown in the app.*
+*Version 2026-12-30. These match the terms shown in the app.*
 
 ## What you can add
 
@@ -13,11 +13,11 @@ Ratings, short tips and dishes you have actually eaten. Keep it about the food.
 
 ## Who sees your ratings and tips
 
-Your ratings count toward each dish’s score without your name. Tips are public: anyone can read them on the dish page, with the score you gave and when you gave it, but never with your name. Your want to try list is private to you.
+Your ratings count toward each dish’s score without your name. Tips are public: anyone can read them on the dish page, with the score you gave and when you gave it. Only people in your groups see your name with them. Your want to try list is private to you.
 
 ## Groups
 
-If you join a group, its members see the name you chose, every dish you’ve rated, your scores and your tips, including ones from before you joined. They don’t see your email, dishes you added that aren’t public, or your want to try list. You can leave any time: your ratings stay, and the group stops seeing them. Anyone with a group’s code can join it, so share it only with people you trust.
+If you join a group, its members see the name you chose, every dish you’ve rated, your scores and your tips, including ones from before you joined. They don’t see your email, dishes you added that aren’t public, or your want to try list. You can leave any time: your ratings stay, and the group stops seeing them. Anyone with a group’s code can join it, so share it only with people you trust. We may open a group for a while, for people testing the app. While it’s open, anyone with an account can join it and see the same things.
 
 ## Zero tolerance
 
@@ -25,7 +25,7 @@ No hate, harassment, threats, sexual content, spam, fake reviews, or personal in
 
 ## Reports
 
-Anyone can report a dish, tip, photo or place. We review every report and remove content that breaks these terms within 24 hours.
+Anyone with an account can report a dish, tip, photo or place. We read every report and remove anything that breaks these terms.
 
 ## Honest scores
 
@@ -45,7 +45,7 @@ To take down a photo you posted, including one from before you deleted your acco
 
 ## Your account
 
-You can delete your account any time from the You tab. Your tips, your group names and your want to try list are deleted. Your ratings stay on the dishes with no name attached. Photos we approved stay too, with no name attached; photos still waiting for review, or not approved, are deleted.
+You can delete your account any time from the You tab. Your tips, your group names, your want to try list and dishes only you can see are deleted. Your ratings stay on the other dishes with no name attached. Photos we approved stay too, with no name attached; photos still waiting for review, or not approved, are deleted.
 
 ## Allergies
 
