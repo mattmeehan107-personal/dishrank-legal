@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # DishRank Privacy Policy
 
-*Last updated 2026-12-30.*
+*Last updated 2026-12-31.*
 
 DishRank helps you decide what to order at restaurants. This policy explains what we collect
 and why. We don't sell your data, show ads, or track you across other apps or websites.
@@ -34,8 +34,11 @@ and why. We don't sell your data, show ads, or track you across other apps or we
   library uses the system picker, so DishRank never sees the rest of your photos. Before a photo
   leaves your phone it is resized and saved as a new image with **no location or camera details**
   (the metadata is stripped). Photos are stored in private storage and linked to your account
-  while it exists. **Nobody but you sees a photo until DishRank has reviewed and approved it**;
-  photos we don't approve are deleted. Approved photos are shown without your name.
+  while it exists. You choose who each photo is for:
+  - **For everyone:** nobody but you sees it until DishRank has reviewed and approved it. Then it is
+    shown without your name. If we don't use it for everyone, we either leave it with you, so that only
+    you see it, or delete it when it breaks the terms.
+  - **Only for you:** the app shows it to nobody else, and we don't review it.
 - **Reports, people you hide, and terms** — when you report something we store who reported what,
   so we can review it. When you hide someone we store who hid whom, so you stay hidden from each
   other. When you agree to the terms we store which version and when.
@@ -89,7 +92,9 @@ opened by anyone else, even with its address.
   trail stays intact. Your ratings stay on the other dishes **anonymously** — no longer linked to you
   or any account — so dish scores don't change suddenly when someone leaves. **Approved dish photos
   also stay, anonymously**: the link to your account is removed and they are never shown with a name.
-  Photos still waiting for review, or not approved, are deleted with your account.
+  All your other photos are deleted with your account: the ones only for you, the ones still waiting
+  for review and the ones we didn't approve.
+- Delete a photo you added: open it under Your photos on the You tab. The file is deleted too.
 - Ask us to remove a photo you posted at any time, including one you added before deleting
   your account: email dishrank.support@gmail.com with the dish and place (a screenshot helps).
   We remove it within 7 days.
